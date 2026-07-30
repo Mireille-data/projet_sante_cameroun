@@ -1,0 +1,72 @@
+============================================================
+RAPPORT DE NETTOYAGE
+============================================================
+
+Lignes de depart               : 10300 
+Doublons stricts supprimes     : 296 
+Doublons patient_id supprimes  : 4 
+Lignes finales                 : 10000 
+
+Valeurs de cout imputees (mediane par diagnostic) : 550 
+Valeurs d'age imputees (mediane globale)          : 46 
+
+Verification categories apres nettoyage :
+
+-- region --
+# A tibble: 11 × 2
+   region            n
+   <chr>         <int>
+ 1 Adamaoua       1015
+ 2 Extrême-Nord    977
+ 3 Sud             955
+ 4 Est             951
+ 5 Centre          948
+ 6 Ouest           937
+ 7 Nord-Ouest      933
+ 8 Littoral        925
+ 9 Nord            917
+10 Sud-Ouest       909
+11 Non renseigné   533
+
+-- gender --
+# A tibble: 3 × 2
+  gender            n
+  <chr>         <int>
+1 Female         4794
+2 Male           4706
+3 Non renseigné   500
+
+-- diagnosis --
+# A tibble: 10 × 2
+   diagnosis                  n
+   <chr>                  <int>
+ 1 Anémie                  1121
+ 2 Malnutrition            1087
+ 3 Infection Respiratoire  1057
+ 4 Paludisme               1053
+ 5 Tuberculose             1049
+ 6 Typhoïde                1048
+ 7 Diarrhée                1042
+ 8 Diabète                 1026
+ 9 Hypertension            1017
+10 Non renseigné            500
+
+-- insurance_status --
+# A tibble: 3 × 2
+  insurance_status     n
+  <chr>            <int>
+1 Uninsured         6158
+2 Insured           3342
+3 Non renseigné      500
+
+Valeurs manquantes restantes :
+          patient_id    consultation_date               region 
+                   0                    0                    0 
+            district        facility_name          patient_age 
+                   0                    0                    0 
+              gender            diagnosis       treatment_cost 
+                   0                    0                    0 
+medication_available    consultation_type     insurance_status 
+                   0                    0                    0 
+         cost_impute           age_impute 
+                   0                    0 

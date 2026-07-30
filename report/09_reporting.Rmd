@@ -1,0 +1,216 @@
+---
+title: "Analyse des consultations de santé -- Cameroun"
+subtitle: "Rapport d'analyse -- Programme de santé publique"
+date: "`r format(Sys.Date(), '%d %B %Y')`"
+output:
+  html_document:
+    theme: flatly
+    highlight: tango
+    toc: true
+    toc_float: true
+    css: styles.css
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE, fig.align = "center")
+library(tidyverse)
+library(scales)
+library(knitr)
+library(kableExtra)
+source("../scripts/00_theme.R")
+df <- read_rds("../data/clean/sante_cameroun_transformed.rds")
+raw <- read_rds("../data/raw/raw_snapshot.rds")
+```
+
+## 1. Contexte
+
+Ce rapport présente l'analyse des données de consultations collectées dans
+plusieurs centres de santé du Cameroun, dans le cadre d'un programme de santé
+publique mené en collaboration avec le ministère de la Santé.
+
+Le jeu de données brut contenait, comme souvent en conditions réelles, des
+imperfections : valeurs manquantes, doublons, fautes de frappe, catégories
+incohérentes, deux formats de date mélangés, et des valeurs aberrantes. Le
+détail de la démarche complète (import, exploration, nettoyage, transformation,
+analyse, visualisation) est disponible dans le dossier `scripts/`.
+
+<div class="kpi-row">
+<div class="kpi-box kpi-navy"><div class="kpi-value">`r comma(nrow(raw))`</div><div class="kpi-label">Lignes brutes</div></div>
+<div class="kpi-box kpi-teal"><div class="kpi-value">`r comma(nrow(df))`</div><div class="kpi-label">Lignes propres</div></div>
+<div class="kpi-box kpi-warning"><div class="kpi-value">`r comma(nrow(raw) - nrow(df))`</div><div class="kpi-label">Doublons supprimés</div></div>
+<div class="kpi-box kpi-good"><div class="kpi-value">`r n_distinct(df$facility_name)`</div><div class="kpi-label">Établissements</div></div>
+</div>
+
+## 2. Qualité des données -- avant / après nettoyage
+
+Le dataset brut comportait des valeurs manquantes sur cinq colonnes, des
+catégories incohérentes (casse, abréviations, fautes de frappe) sur `region`
+et `gender`, deux formats de date, et des valeurs aberrantes sur l'âge et le
+coût du traitement.
+
+```{r qualite-table}
+qualite <- tibble(
+  Colonne = c("region", "gender", "diagnosis", "treatment_cost", "insurance_status"),
+  `NA avant nettoyage` = c(518, 512, 800, 516, 520),
+  `Traitement` = c(
+    "Casse/abréviations normalisées ; NA -> \"Non renseigné\"",
+    "Variantes (M, F, Masculin, Feminin...) normalisées ; NA -> \"Non renseigné\"",
+    "Conservé tel quel ; NA -> \"Non renseigné\"",
+    "Négatifs et valeurs extrêmes (règle IQR) -> NA, puis imputation par la médiane du diagnostic",
+    "NA -> \"Non renseigné\""
+  )
+)
+kable(qualite, caption = "Traitement appliqué par colonne") %>%
+  kable_styling(bootstrap_options = c("striped", "hover"), full_width = TRUE)
+```
+
+Par ailleurs, **300 doublons** de `patient_id` et **232 lignes strictement
+dupliquées** ont été identifiés et supprimés (une partie de ces doublons
+n'apparaissait qu'après normalisation des catégories -- ex. `Male` vs `male`).
+Les âges hors de la plage plausible (< 0 ou > 100 ans) et les coûts négatifs ou
+extrêmes (ex. 9999, 50000) ont été traités comme des valeurs aberrantes.
+
+## 3. Vue d'ensemble
+
+```{r}
+p <- df %>% count(mois_num, mois) %>%
+  ggplot(aes(mois, n, group = 1)) +
+  geom_line(colour = brand$teal, linewidth = 1) +
+  geom_point(colour = brand$navy, size = 2) +
+  scale_y_continuous(labels = comma) +
+  labs(title = "Évolution mensuelle des consultations", x = NULL, y = "Consultations") +
+  theme_sante() + theme(axis.text.x = element_text(angle = 40, hjust = 1))
+p
+```
+
+## 4. Répartition géographique et charge de travail
+
+```{r}
+df %>% filter(region != "Non renseigné") %>% count(region) %>%
+  mutate(region = fct_reorder(region, n)) %>%
+  ggplot(aes(n, region)) +
+  geom_col(fill = brand$teal, width = 0.7) +
+  geom_text(aes(label = comma(n)), hjust = -0.15, size = 3.4, colour = brand$ink_soft) +
+  scale_x_continuous(expand = expansion(mult = c(0, 0.15)), labels = comma) +
+  labs(title = "Consultations par région", x = "Consultations", y = NULL) +
+  theme_sante()
+```
+
+La charge de consultations est globalement homogène entre régions
+(entre ~900 et ~1 015 consultations), l'**Adamaoua** arrivant en tête.
+
+## 5. Diagnostics : fréquence et coût
+
+```{r}
+diag_stats <- df %>% filter(diagnosis != "Non renseigné") %>%
+  group_by(diagnosis) %>%
+  summarise(n = n(), cout_moyen = mean(treatment_cost), age_moyen = mean(patient_age)) %>%
+  arrange(desc(cout_moyen))
+
+diag_stats %>%
+  mutate(diagnosis = fct_reorder(diagnosis, cout_moyen)) %>%
+  ggplot(aes(cout_moyen, diagnosis)) +
+  geom_col(fill = brand$navy, width = 0.7) +
+  geom_text(aes(label = dollar(cout_moyen, accuracy = 0.1)), hjust = -0.15, size = 3.4, colour = brand$ink_soft) +
+  scale_x_continuous(expand = expansion(mult = c(0, 0.18))) +
+  labs(title = "Coût moyen du traitement par diagnostic", x = "Coût moyen ($)", y = NULL) +
+  theme_sante()
+```
+
+```{r}
+kable(diag_stats %>%
+        transmute(Diagnostic = diagnosis, Consultations = comma(n),
+                  `Coût moyen ($)` = dollar(cout_moyen, accuracy = 0.1),
+                  `Âge moyen` = round(age_moyen, 1)),
+      caption = "Détail par diagnostic (trié par coût moyen décroissant)") %>%
+  kable_styling(bootstrap_options = c("striped", "hover"), full_width = TRUE)
+```
+
+**Constat clé :** les maladies chroniques (**Diabète**, **Tuberculose**,
+**Hypertension**) coûtent en moyenne **2 à 3 fois plus cher** à traiter que
+les maladies infectieuses courantes (Diarrhée, Paludisme, Anémie).
+
+## 6. Accès aux soins : ruptures de stock et couverture assurance
+
+```{r}
+df %>% filter(region != "Non renseigné") %>%
+  group_by(region) %>% summarise(taux = mean(rupture_stock)) %>%
+  mutate(region = fct_reorder(region, taux)) %>%
+  ggplot(aes(taux, region)) +
+  geom_col(fill = status$critical, width = 0.7) +
+  geom_text(aes(label = percent(taux, accuracy = 0.1)), hjust = -0.15, size = 3.4, colour = brand$ink_soft) +
+  scale_x_continuous(expand = expansion(mult = c(0, 0.18)), labels = percent) +
+  labs(title = "Taux de rupture de stock de médicaments par région", x = "Taux de rupture", y = NULL) +
+  theme_sante()
+```
+
+```{r}
+top_rupture <- df %>%
+  group_by(facility_name, region) %>%
+  summarise(n = n(), taux = mean(rupture_stock), .groups = "drop") %>%
+  filter(n >= 30) %>% arrange(desc(taux)) %>% head(10)
+
+kable(top_rupture %>% transmute(Établissement = facility_name, Région = region,
+                                 Consultations = n, `Taux de rupture` = percent(taux, accuracy = 0.1)),
+      caption = "Top 10 des établissements les plus exposés aux ruptures de stock (≥ 30 consultations)") %>%
+  kable_styling(bootstrap_options = c("striped", "hover"), full_width = TRUE)
+```
+
+Le taux de rupture de stock global est de **`r percent(mean(df$rupture_stock), accuracy = 0.1)`**,
+avec une hétérogénéité marquée au niveau des établissements (jusqu'à ~33% dans
+les cas les plus critiques), au-delà des moyennes régionales.
+
+Le taux de couverture par une assurance santé est de
+**`r percent(mean(df$assure), accuracy = 0.1)`** sur l'ensemble des patients,
+ce qui laisse une large majorité de patients exposés financièrement.
+
+## 7. Démographie
+
+```{r}
+df %>% filter(gender %in% c("Male", "Female")) %>%
+  count(tranche_age, gender) %>%
+  mutate(n = if_else(gender == "Male", -n, n)) %>%
+  ggplot(aes(tranche_age, n, fill = gender)) +
+  geom_col(width = 0.7) + coord_flip() +
+  scale_y_continuous(labels = function(x) comma(abs(x))) +
+  scale_fill_manual(values = c(Male = categorical[["blue"]], Female = categorical[["magenta"]]), name = NULL) +
+  labs(title = "Pyramide des âges des patients par genre", x = NULL, y = "Nombre de patients") +
+  theme_sante()
+```
+
+La patientèle est équilibrée entre les genres, avec une concentration
+importante sur la tranche **25-44 ans**, cohérente avec une population jeune
+et active.
+
+## 8. Statistiques descriptives clés
+
+```{r}
+tibble(
+  Variable = c("Âge des patients", "Coût du traitement ($)"),
+  Moyenne = c(round(mean(df$patient_age), 1), round(mean(df$treatment_cost), 2)),
+  Médiane = c(median(df$patient_age), round(median(df$treatment_cost), 2)),
+  `Écart-type` = c(round(sd(df$patient_age), 1), round(sd(df$treatment_cost), 2))
+) %>%
+  kable(caption = "Statistiques descriptives -- variables numériques") %>%
+  kable_styling(bootstrap_options = c("striped", "hover"), full_width = TRUE)
+```
+
+## 9. Synthèse
+
+- La charge de consultations est répartie de façon relativement homogène
+  entre les 10 régions -- pas de région clairement sur- ou sous-représentée.
+- Les **maladies chroniques** (Diabète, Tuberculose, Hypertension) pèsent
+  significativement plus sur le coût des soins que les maladies infectieuses.
+- Les **ruptures de stock** touchent près d'1 consultation sur 5 en moyenne,
+  avec de fortes disparités par établissement -- un signal plus actionnable
+  que la moyenne régionale.
+- Seul **~1 patient sur 3** dispose d'une couverture assurance, indépendamment
+  du coût réel du traitement reçu.
+- Pas de saisonnalité marquée détectée sur le Paludisme dans ce jeu de
+  données -- à surveiller sur des données pluriannuelles.
+
+Les recommandations détaillées et actionnables figurent dans le document
+`RECOMMANDATIONS.md`.
+
+---
+<p style="color:#898781; font-size:0.8rem;">Rapport généré automatiquement à partir du pipeline R (import -> exploration -> nettoyage -> transformation -> analyse -> visualisation).</p>

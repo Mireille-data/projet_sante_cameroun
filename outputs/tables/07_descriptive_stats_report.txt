@@ -1,0 +1,59 @@
+============================================================
+STATISTIQUES DESCRIPTIVES
+============================================================
+
+--- Variables numeriques ---
+# A tibble: 2 × 10
+  variable         n moyenne mediane ecart_type variance   min    q1    q3   max
+  <chr>        <int>   <dbl>   <dbl>      <dbl>    <dbl> <dbl> <dbl> <dbl> <dbl>
+1 patient_age  10000    30.0    30        17.3     298.      0  17    42    95  
+2 treatment_c… 10000    17.4    16.3       8.60     73.9     2  10.9  23.5  45.2
+
+--- Cout moyen par region ---
+# A tibble: 10 × 5
+   region           n moyenne mediane ecart_type
+   <chr>        <int>   <dbl>   <dbl>      <dbl>
+ 1 Littoral       925    17.8    16.9       8.72
+ 2 Extrême-Nord   977    17.6    16.6       8.91
+ 3 Nord           917    17.4    16.3       8.84
+ 4 Centre         948    17.4    16.4       8.67
+ 5 Est            951    17.3    16.3       8.47
+ 6 Sud-Ouest      909    17.3    15.9       8.45
+ 7 Ouest          937    17.3    16.4       8.27
+ 8 Adamaoua      1015    17.2    16.2       8.53
+ 9 Nord-Ouest     933    17.2    16.3       8.24
+10 Sud            955    17.2    15.9       8.56
+
+--- Age moyen par diagnostic ---
+# A tibble: 9 × 5
+  diagnosis                  n age_moyen age_median age_sd
+  <chr>                  <int>     <dbl>      <dbl>  <dbl>
+1 Diabète                 1026      30.9         30   17.5
+2 Hypertension            1017      30.3         30   17.6
+3 Malnutrition            1087      30.3         29   17.4
+4 Paludisme               1053      29.9         30   17.3
+5 Diarrhée                1042      29.9         30   17.0
+6 Anémie                  1121      29.8         29   18.0
+7 Typhoïde                1048      29.7         29   16.8
+8 Tuberculose             1049      29.5         29   17.2
+9 Infection Respiratoire  1057      29.4         30   16.8
+
+--- Distribution : tranche d'age ---
+# A tibble: 6 × 3
+  tranche_age     n    pct
+  <fct>       <int>  <dbl>
+1 25-44 ans    4045 0.404 
+2 15-24 ans    1930 0.193 
+3 45-64 ans    1755 0.176 
+4 5-14 ans     1179 0.118 
+5 0-4 ans       812 0.0812
+6 65 ans et +   279 0.0279
+
+--- Distribution : genre ---
+# A tibble: 3 × 3
+  gender            n   pct
+  <chr>         <int> <dbl>
+1 Female         4794 0.479
+2 Male           4706 0.471
+3 Non renseigné   500 0.05 
+

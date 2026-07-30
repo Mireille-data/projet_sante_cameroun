@@ -1,0 +1,296 @@
+region,district,facility_name,consultations,taux_rupture
+Adamaoua,Meiganga,District Hospital Meiganga,82,0.14634146341463414
+Extrême-Nord,Mokolo,Centre de Santé Urbain Mokolo,82,0.1951219512195122
+Littoral,Douala II,District Hospital Douala II,82,0.1951219512195122
+Est,Yokadouma,Clinique Communautaire Yokadouma,81,0.1728395061728395
+Sud-Ouest,Limbe,Clinique Communautaire Limbe,81,0.12345679012345678
+Adamaoua,Tibati,Centre Médical Intégré Tibati,79,0.16455696202531644
+Centre,Yaoundé I,Centre Médical Intégré Yaoundé I,79,0.1518987341772152
+Nord-Ouest,Wum,Centre Médical Intégré Wum,79,0.17721518987341772
+Extrême-Nord,Mokolo,Clinique Communautaire Mokolo,78,0.19230769230769232
+Nord,Guider,Centre Médical Intégré Guider,78,0.16666666666666666
+Ouest,Bafoussam,Centre Médical Intégré Bafoussam,78,0.15384615384615385
+Adamaoua,Tibati,Hôpital Régional Tibati,77,0.22077922077922077
+Extrême-Nord,Kousseri,Hôpital Régional Kousseri,77,0.16883116883116883
+Est,Bertoua,Centre de Santé Urbain Bertoua,76,0.21052631578947367
+Sud,Ebolowa,Hôpital Régional Ebolowa,76,0.2236842105263158
+Centre,Mbalmayo,Centre de Santé Urbain Mbalmayo,75,0.16
+Adamaoua,Tibati,Clinique Communautaire Tibati,74,0.14864864864864866
+Est,Bertoua,Clinique Communautaire Bertoua,74,0.20270270270270271
+Nord-Ouest,Bamenda,Centre Médical Intégré Bamenda,74,0.2702702702702703
+Sud,Kribi,Clinique Communautaire Kribi,74,0.0945945945945946
+Littoral,Douala II,Clinique Communautaire Douala II,73,0.136986301369863
+Sud,Sangmélima,Centre de Santé Urbain Sangmélima,73,0.2602739726027397
+Nord-Ouest,Wum,Clinique Communautaire Wum,72,0.20833333333333334
+Ouest,Dschang,Hôpital Régional Dschang,72,0.1527777777777778
+Sud,Ebolowa,Centre Médical Intégré Ebolowa,72,0.2361111111111111
+Adamaoua,Meiganga,Centre de Santé Urbain Meiganga,71,0.1267605633802817
+Centre,Mbalmayo,Centre Médical Intégré Mbalmayo,71,0.22535211267605634
+Nord,Garoua,Clinique Communautaire Garoua,71,0.14084507042253522
+Nord-Ouest,Kumbo,Centre de Santé Urbain Kumbo,71,0.11267605633802817
+Sud,Ebolowa,District Hospital Ebolowa,71,0.16901408450704225
+Adamaoua,Meiganga,Centre Médical Intégré Meiganga,70,0.21428571428571427
+Adamaoua,Meiganga,Clinique Communautaire Meiganga,70,0.17142857142857143
+Centre,Yaoundé I,Hôpital Régional Yaoundé I,70,0.24285714285714285
+Extrême-Nord,Maroua,Clinique Communautaire Maroua,69,0.17391304347826086
+Ouest,Dschang,Centre Médical Intégré Dschang,69,0.15942028985507245
+Ouest,Mbouda,Hôpital Régional Mbouda,69,0.17391304347826086
+Sud-Ouest,Kumba,Hôpital Régional Kumba,69,0.2028985507246377
+Adamaoua,Ngaoundéré,Hôpital Régional Ngaoundéré,68,0.19117647058823528
+Est,Bertoua,District Hospital Bertoua,68,0.19117647058823528
+Sud,Sangmélima,Hôpital Régional Sangmélima,68,0.22058823529411764
+Nord,Garoua,Centre de Santé Urbain Garoua,67,0.23880597014925373
+Nord,Garoua,District Hospital Garoua,67,0.13432835820895522
+Nord,Guider,Clinique Communautaire Guider,67,0.208955223880597
+Centre,Mbalmayo,Hôpital Régional Mbalmayo,66,0.25757575757575757
+Est,Batouri,Centre Médical Intégré Batouri,66,0.3181818181818182
+Extrême-Nord,Mokolo,Centre Médical Intégré Mokolo,66,0.16666666666666666
+Littoral,Douala I,Clinique Communautaire Douala I,66,0.13636363636363635
+Sud-Ouest,Kumba,Centre Médical Intégré Kumba,66,0.18181818181818182
+Adamaoua,Ngaoundéré,Clinique Communautaire Ngaoundéré,65,0.2
+Centre,Mbalmayo,District Hospital Mbalmayo,65,0.26153846153846155
+Est,Batouri,Clinique Communautaire Batouri,65,0.24615384615384617
+Extrême-Nord,Maroua,District Hospital Maroua,65,0.24615384615384617
+Littoral,Nkongsamba,Centre Médical Intégré Nkongsamba,65,0.15384615384615385
+Nord-Ouest,Kumbo,Clinique Communautaire Kumbo,65,0.12307692307692308
+Ouest,Bafoussam,Hôpital Régional Bafoussam,65,0.15384615384615385
+Sud-Ouest,Limbe,Centre de Santé Urbain Limbe,65,0.2
+Adamaoua,Ngaoundéré,Centre de Santé Urbain Ngaoundéré,64,0.125
+Adamaoua,Ngaoundéré,District Hospital Ngaoundéré,64,0.15625
+Centre,Yaoundé II,Clinique Communautaire Yaoundé II,64,0.203125
+Est,Batouri,Centre de Santé Urbain Batouri,64,0.1875
+Extrême-Nord,Kousseri,Centre Médical Intégré Kousseri,64,0.15625
+Extrême-Nord,Kousseri,District Hospital Kousseri,64,0.15625
+Extrême-Nord,Maroua,Centre Médical Intégré Maroua,64,0.171875
+Extrême-Nord,Mokolo,District Hospital Mokolo,64,0.09375
+Nord-Ouest,Bamenda,Hôpital Régional Bamenda,64,0.109375
+Nord-Ouest,Wum,Centre de Santé Urbain Wum,64,0.15625
+Sud,Sangmélima,District Hospital Sangmélima,64,0.21875
+Sud-Ouest,Buea,District Hospital Buea,64,0.21875
+Adamaoua,Tibati,Centre de Santé Urbain Tibati,63,0.1746031746031746
+Littoral,Douala I,Centre de Santé Urbain Douala I,63,0.20634920634920634
+Littoral,Douala II,Hôpital Régional Douala II,63,0.12698412698412698
+Littoral,Nkongsamba,Centre de Santé Urbain Nkongsamba,63,0.23809523809523808
+Nord-Ouest,Bamenda,District Hospital Bamenda,63,0.19047619047619047
+Nord-Ouest,Kumbo,Centre Médical Intégré Kumbo,63,0.06349206349206349
+Sud,Ebolowa,Clinique Communautaire Ebolowa,63,0.19047619047619047
+Sud-Ouest,Buea,Centre de Santé Urbain Buea,63,0.09523809523809523
+Sud-Ouest,Buea,Clinique Communautaire Buea,63,0.19047619047619047
+Centre,Yaoundé II,Centre de Santé Urbain Yaoundé II,62,0.25806451612903225
+Est,Batouri,Hôpital Régional Batouri,62,0.27419354838709675
+Est,Yokadouma,District Hospital Yokadouma,62,0.14516129032258066
+Ouest,Dschang,Clinique Communautaire Dschang,62,0.24193548387096775
+Centre,Yaoundé I,Centre de Santé Urbain Yaoundé I,61,0.2786885245901639
+Littoral,Nkongsamba,Clinique Communautaire Nkongsamba,61,0.11475409836065574
+Nord,Garoua,Centre Médical Intégré Garoua,61,0.21311475409836064
+Ouest,Bafoussam,District Hospital Bafoussam,61,0.18032786885245902
+Ouest,Dschang,Centre de Santé Urbain Dschang,61,0.18032786885245902
+Sud,Kribi,Centre Médical Intégré Kribi,61,0.18032786885245902
+Sud,Kribi,Hôpital Régional Kribi,61,0.11475409836065574
+Centre,Mbalmayo,Clinique Communautaire Mbalmayo,60,0.08333333333333333
+Extrême-Nord,Kousseri,Centre de Santé Urbain Kousseri,60,0.15
+Littoral,Douala I,Centre Médical Intégré Douala I,60,0.16666666666666666
+Nord,Guider,Centre de Santé Urbain Guider,60,0.13333333333333333
+Nord-Ouest,Kumbo,Hôpital Régional Kumbo,60,0.13333333333333333
+Ouest,Dschang,District Hospital Dschang,60,0.23333333333333334
+Ouest,Mbouda,Centre Médical Intégré Mbouda,60,0.2
+Sud-Ouest,Buea,Hôpital Régional Buea,60,0.2
+Adamaoua,Ngaoundéré,Centre Médical Intégré Ngaoundéré,59,0.1864406779661017
+Centre,Yaoundé I,District Hospital Yaoundé I,59,0.288135593220339
+Est,Bertoua,Centre Médical Intégré Bertoua,59,0.1016949152542373
+Est,Yokadouma,Centre de Santé Urbain Yokadouma,59,0.1694915254237288
+Extrême-Nord,Kousseri,Clinique Communautaire Kousseri,59,0.15254237288135594
+Littoral,Douala I,District Hospital Douala I,59,0.1694915254237288
+Nord,Guider,Hôpital Régional Guider,59,0.13559322033898305
+Nord,Pitoa,District Hospital Pitoa,59,0.15254237288135594
+Ouest,Mbouda,Centre de Santé Urbain Mbouda,59,0.15254237288135594
+Sud,Sangmélima,Centre Médical Intégré Sangmélima,59,0.22033898305084745
+Centre,Yaoundé II,Hôpital Régional Yaoundé II,58,0.20689655172413793
+Est,Batouri,District Hospital Batouri,58,0.22413793103448276
+Nord,Pitoa,Centre Médical Intégré Pitoa,58,0.22413793103448276
+Nord,Pitoa,Centre de Santé Urbain Pitoa,58,0.13793103448275862
+Centre,Yaoundé II,Centre Médical Intégré Yaoundé II,57,0.10526315789473684
+Est,Yokadouma,Centre Médical Intégré Yokadouma,57,0.19298245614035087
+Extrême-Nord,Maroua,Hôpital Régional Maroua,57,0.2982456140350877
+Ouest,Bafoussam,Clinique Communautaire Bafoussam,57,0.19298245614035087
+Ouest,Mbouda,District Hospital Mbouda,57,0.2631578947368421
+Sud-Ouest,Kumba,Centre de Santé Urbain Kumba,57,0.07017543859649122
+Sud-Ouest,Limbe,District Hospital Limbe,57,0.15789473684210525
+Littoral,Douala I,Hôpital Régional Douala I,56,0.23214285714285715
+Nord,Guider,District Hospital Guider,56,0.26785714285714285
+Nord-Ouest,Wum,Hôpital Régional Wum,56,0.08928571428571429
+Ouest,Bafoussam,Centre de Santé Urbain Bafoussam,56,0.19642857142857142
+Sud,Ebolowa,Centre de Santé Urbain Ebolowa,56,0.3392857142857143
+Sud,Sangmélima,Clinique Communautaire Sangmélima,56,0.19642857142857142
+Sud-Ouest,Buea,Centre Médical Intégré Buea,56,0.10714285714285714
+Sud-Ouest,Kumba,Clinique Communautaire Kumba,56,0.32142857142857145
+Adamaoua,Tibati,District Hospital Tibati,55,0.16363636363636364
+Extrême-Nord,Maroua,Centre de Santé Urbain Maroua,55,0.2
+Littoral,Douala II,Centre de Santé Urbain Douala II,55,0.16363636363636364
+Littoral,Nkongsamba,Hôpital Régional Nkongsamba,55,0.12727272727272726
+Nord,Garoua,Hôpital Régional Garoua,55,0.21818181818181817
+Nord-Ouest,Bamenda,Centre de Santé Urbain Bamenda,55,0.16363636363636364
+Sud-Ouest,Limbe,Centre Médical Intégré Limbe,55,0.14545454545454545
+Adamaoua,Meiganga,Hôpital Régional Meiganga,54,0.2037037037037037
+Littoral,Nkongsamba,District Hospital Nkongsamba,54,0.07407407407407407
+Nord,Pitoa,Hôpital Régional Pitoa,54,0.2777777777777778
+Extrême-Nord,Mokolo,Hôpital Régional Mokolo,53,0.20754716981132076
+Nord-Ouest,Kumbo,District Hospital Kumbo,52,0.15384615384615385
+Sud,Kribi,Centre de Santé Urbain Kribi,52,0.15384615384615385
+Centre,Yaoundé I,Clinique Communautaire Yaoundé I,51,0.17647058823529413
+Est,Yokadouma,Hôpital Régional Yokadouma,51,0.21568627450980393
+Ouest,Mbouda,Clinique Communautaire Mbouda,51,0.1568627450980392
+Sud-Ouest,Limbe,Hôpital Régional Limbe,51,0.19607843137254902
+Centre,Yaoundé II,District Hospital Yaoundé II,50,0.1
+Littoral,Douala II,Centre Médical Intégré Douala II,50,0.12
+Est,Bertoua,Hôpital Régional Bertoua,49,0.16326530612244897
+Sud,Kribi,District Hospital Kribi,49,0.16326530612244897
+Nord-Ouest,Wum,District Hospital Wum,48,0.16666666666666666
+Nord,Pitoa,Clinique Communautaire Pitoa,47,0.0851063829787234
+Nord-Ouest,Bamenda,Clinique Communautaire Bamenda,47,0.19148936170212766
+Sud-Ouest,Kumba,District Hospital Kumba,46,0.1956521739130435
+Non renseigné,Douala II,Clinique Communautaire Douala II,11,0.09090909090909091
+Non renseigné,Douala I,Clinique Communautaire Douala I,10,0.2
+Non renseigné,Douala I,Centre de Santé Urbain Douala I,9,0.1111111111111111
+Non renseigné,Batouri,District Hospital Batouri,8,0.125
+Non renseigné,Douala I,Centre Médical Intégré Douala I,8,0.5
+Non renseigné,Dschang,Centre Médical Intégré Dschang,8,0
+Non renseigné,Wum,Centre de Santé Urbain Wum,8,0.25
+Non renseigné,Douala II,District Hospital Douala II,7,0.42857142857142855
+Non renseigné,Mbouda,Centre Médical Intégré Mbouda,7,0.2857142857142857
+Non renseigné,Mbouda,Centre de Santé Urbain Mbouda,7,0.14285714285714285
+Non renseigné,Mokolo,Centre de Santé Urbain Mokolo,7,0.14285714285714285
+Non renseigné,Mokolo,Clinique Communautaire Mokolo,7,0
+Non renseigné,Sangmélima,District Hospital Sangmélima,7,0.2857142857142857
+Non renseigné,Tibati,Hôpital Régional Tibati,7,0.14285714285714285
+Non renseigné,Batouri,Clinique Communautaire Batouri,6,0.16666666666666666
+Non renseigné,Douala I,Hôpital Régional Douala I,6,0
+Non renseigné,Kumbo,Centre Médical Intégré Kumbo,6,0.3333333333333333
+Non renseigné,Nkongsamba,Clinique Communautaire Nkongsamba,6,0
+Non renseigné,Nkongsamba,Hôpital Régional Nkongsamba,6,0
+Non renseigné,Sangmélima,Hôpital Régional Sangmélima,6,0
+Non renseigné,Tibati,Clinique Communautaire Tibati,6,0.16666666666666666
+Non renseigné,Wum,Hôpital Régional Wum,6,0
+Non renseigné,Yaoundé II,Clinique Communautaire Yaoundé II,6,0.16666666666666666
+Non renseigné,Bafoussam,Centre Médical Intégré Bafoussam,5,0
+Non renseigné,Bafoussam,Hôpital Régional Bafoussam,5,0
+Non renseigné,Bamenda,Centre de Santé Urbain Bamenda,5,0
+Non renseigné,Bertoua,Centre Médical Intégré Bertoua,5,0.2
+Non renseigné,Bertoua,Hôpital Régional Bertoua,5,0
+Non renseigné,Buea,Centre Médical Intégré Buea,5,0.2
+Non renseigné,Dschang,District Hospital Dschang,5,0.6
+Non renseigné,Kousseri,Hôpital Régional Kousseri,5,0.2
+Non renseigné,Kribi,Centre de Santé Urbain Kribi,5,0
+Non renseigné,Kumba,Centre de Santé Urbain Kumba,5,0
+Non renseigné,Limbe,Hôpital Régional Limbe,5,0
+Non renseigné,Maroua,Clinique Communautaire Maroua,5,0.2
+Non renseigné,Maroua,District Hospital Maroua,5,0
+Non renseigné,Mokolo,District Hospital Mokolo,5,0
+Non renseigné,Ngaoundéré,Centre Médical Intégré Ngaoundéré,5,0.4
+Non renseigné,Ngaoundéré,Hôpital Régional Ngaoundéré,5,0.4
+Non renseigné,Nkongsamba,District Hospital Nkongsamba,5,0.6
+Non renseigné,Tibati,Centre Médical Intégré Tibati,5,0
+Non renseigné,Yaoundé I,Clinique Communautaire Yaoundé I,5,0
+Non renseigné,Yokadouma,Centre de Santé Urbain Yokadouma,5,0.2
+Non renseigné,Bafoussam,Clinique Communautaire Bafoussam,4,0.5
+Non renseigné,Batouri,Hôpital Régional Batouri,4,0.25
+Non renseigné,Bertoua,Centre de Santé Urbain Bertoua,4,0.5
+Non renseigné,Douala I,District Hospital Douala I,4,0
+Non renseigné,Douala II,Centre de Santé Urbain Douala II,4,0.25
+Non renseigné,Douala II,Hôpital Régional Douala II,4,0.25
+Non renseigné,Garoua,District Hospital Garoua,4,0.25
+Non renseigné,Kousseri,Centre Médical Intégré Kousseri,4,0
+Non renseigné,Kousseri,Clinique Communautaire Kousseri,4,0.25
+Non renseigné,Kumba,Centre Médical Intégré Kumba,4,0.25
+Non renseigné,Maroua,Hôpital Régional Maroua,4,0.25
+Non renseigné,Mbalmayo,Centre de Santé Urbain Mbalmayo,4,0.25
+Non renseigné,Meiganga,Centre Médical Intégré Meiganga,4,0.25
+Non renseigné,Ngaoundéré,Centre de Santé Urbain Ngaoundéré,4,0
+Non renseigné,Pitoa,Centre Médical Intégré Pitoa,4,0.25
+Non renseigné,Pitoa,District Hospital Pitoa,4,0.25
+Non renseigné,Pitoa,Hôpital Régional Pitoa,4,0
+Non renseigné,Sangmélima,Centre Médical Intégré Sangmélima,4,0
+Non renseigné,Sangmélima,Centre de Santé Urbain Sangmélima,4,0.5
+Non renseigné,Sangmélima,Clinique Communautaire Sangmélima,4,0.25
+Non renseigné,Tibati,Centre de Santé Urbain Tibati,4,0.25
+Non renseigné,Wum,Clinique Communautaire Wum,4,0
+Non renseigné,Yaoundé I,Centre Médical Intégré Yaoundé I,4,0.5
+Non renseigné,Yaoundé II,Centre Médical Intégré Yaoundé II,4,0
+Non renseigné,Yaoundé II,Centre de Santé Urbain Yaoundé II,4,0.25
+Non renseigné,Yaoundé II,District Hospital Yaoundé II,4,0
+Non renseigné,Bamenda,Centre Médical Intégré Bamenda,3,0.3333333333333333
+Non renseigné,Bamenda,District Hospital Bamenda,3,0.3333333333333333
+Non renseigné,Bamenda,Hôpital Régional Bamenda,3,0
+Non renseigné,Batouri,Centre Médical Intégré Batouri,3,0.3333333333333333
+Non renseigné,Buea,Clinique Communautaire Buea,3,0
+Non renseigné,Douala II,Centre Médical Intégré Douala II,3,0
+Non renseigné,Dschang,Hôpital Régional Dschang,3,0
+Non renseigné,Ebolowa,Centre Médical Intégré Ebolowa,3,0.3333333333333333
+Non renseigné,Ebolowa,District Hospital Ebolowa,3,0.3333333333333333
+Non renseigné,Ebolowa,Hôpital Régional Ebolowa,3,0
+Non renseigné,Garoua,Centre Médical Intégré Garoua,3,0
+Non renseigné,Garoua,Centre de Santé Urbain Garoua,3,0
+Non renseigné,Guider,Centre Médical Intégré Guider,3,0
+Non renseigné,Kousseri,District Hospital Kousseri,3,0
+Non renseigné,Kribi,Centre Médical Intégré Kribi,3,0
+Non renseigné,Kribi,Clinique Communautaire Kribi,3,0
+Non renseigné,Kumbo,District Hospital Kumbo,3,0
+Non renseigné,Kumbo,Hôpital Régional Kumbo,3,0
+Non renseigné,Limbe,Centre Médical Intégré Limbe,3,0
+Non renseigné,Limbe,Centre de Santé Urbain Limbe,3,0.3333333333333333
+Non renseigné,Mbalmayo,Clinique Communautaire Mbalmayo,3,0
+Non renseigné,Mbouda,Hôpital Régional Mbouda,3,0
+Non renseigné,Meiganga,Clinique Communautaire Meiganga,3,0
+Non renseigné,Meiganga,District Hospital Meiganga,3,0.3333333333333333
+Non renseigné,Meiganga,Hôpital Régional Meiganga,3,0
+Non renseigné,Nkongsamba,Centre de Santé Urbain Nkongsamba,3,0
+Non renseigné,Pitoa,Clinique Communautaire Pitoa,3,0
+Non renseigné,Wum,Centre Médical Intégré Wum,3,0
+Non renseigné,Yaoundé II,Hôpital Régional Yaoundé II,3,0
+Non renseigné,Yokadouma,District Hospital Yokadouma,3,0.3333333333333333
+Non renseigné,Bafoussam,Centre de Santé Urbain Bafoussam,2,0.5
+Non renseigné,Bafoussam,District Hospital Bafoussam,2,1
+Non renseigné,Bamenda,Clinique Communautaire Bamenda,2,0
+Non renseigné,Batouri,Centre de Santé Urbain Batouri,2,0.5
+Non renseigné,Bertoua,District Hospital Bertoua,2,0
+Non renseigné,Buea,District Hospital Buea,2,0
+Non renseigné,Buea,Hôpital Régional Buea,2,0.5
+Non renseigné,Dschang,Centre de Santé Urbain Dschang,2,0.5
+Non renseigné,Dschang,Clinique Communautaire Dschang,2,0.5
+Non renseigné,Ebolowa,Centre de Santé Urbain Ebolowa,2,0
+Non renseigné,Ebolowa,Clinique Communautaire Ebolowa,2,0.5
+Non renseigné,Garoua,Clinique Communautaire Garoua,2,0
+Non renseigné,Guider,Centre de Santé Urbain Guider,2,0.5
+Non renseigné,Guider,Hôpital Régional Guider,2,0
+Non renseigné,Kribi,District Hospital Kribi,2,0
+Non renseigné,Kumba,Clinique Communautaire Kumba,2,0
+Non renseigné,Kumba,District Hospital Kumba,2,0
+Non renseigné,Kumba,Hôpital Régional Kumba,2,0
+Non renseigné,Limbe,Clinique Communautaire Limbe,2,0
+Non renseigné,Mbalmayo,Centre Médical Intégré Mbalmayo,2,0
+Non renseigné,Mbalmayo,Hôpital Régional Mbalmayo,2,0
+Non renseigné,Mbouda,Clinique Communautaire Mbouda,2,0
+Non renseigné,Mbouda,District Hospital Mbouda,2,0
+Non renseigné,Ngaoundéré,Clinique Communautaire Ngaoundéré,2,0
+Non renseigné,Wum,District Hospital Wum,2,0
+Non renseigné,Yaoundé I,Hôpital Régional Yaoundé I,2,0
+Non renseigné,Yokadouma,Clinique Communautaire Yokadouma,2,0
+Non renseigné,Yokadouma,Hôpital Régional Yokadouma,2,0
+Non renseigné,Bertoua,Clinique Communautaire Bertoua,1,0
+Non renseigné,Buea,Centre de Santé Urbain Buea,1,0
+Non renseigné,Garoua,Hôpital Régional Garoua,1,0
+Non renseigné,Guider,Clinique Communautaire Guider,1,1
+Non renseigné,Kousseri,Centre de Santé Urbain Kousseri,1,0
+Non renseigné,Kumbo,Centre de Santé Urbain Kumbo,1,0
+Non renseigné,Kumbo,Clinique Communautaire Kumbo,1,0
+Non renseigné,Limbe,District Hospital Limbe,1,1
+Non renseigné,Maroua,Centre Médical Intégré Maroua,1,1
+Non renseigné,Maroua,Centre de Santé Urbain Maroua,1,0
+Non renseigné,Mbalmayo,District Hospital Mbalmayo,1,0
+Non renseigné,Meiganga,Centre de Santé Urbain Meiganga,1,0
+Non renseigné,Mokolo,Hôpital Régional Mokolo,1,1
+Non renseigné,Ngaoundéré,District Hospital Ngaoundéré,1,0
+Non renseigné,Nkongsamba,Centre Médical Intégré Nkongsamba,1,0
+Non renseigné,Pitoa,Centre de Santé Urbain Pitoa,1,0
+Non renseigné,Yaoundé I,Centre de Santé Urbain Yaoundé I,1,0
+Non renseigné,Yokadouma,Centre Médical Intégré Yokadouma,1,0

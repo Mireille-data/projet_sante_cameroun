@@ -1,0 +1,136 @@
+============================================================
+RAPPORT D'EXPLORATION -- Consultations sante, Cameroun
+============================================================
+
+--- Dimensions ---
+10300 lignes, 12 colonnes
+
+--- Valeurs manquantes par colonne ---
+          patient_id    consultation_date               region 
+                   0                    0                  518 
+            district        facility_name          patient_age 
+                   0                    0                    0 
+              gender            diagnosis       treatment_cost 
+                 512                  800                  516 
+medication_available    consultation_type     insurance_status 
+                   0                    0                  520 
+
+--- % de valeurs manquantes ---
+          patient_id    consultation_date               region 
+                 0.0                  0.0                  5.0 
+            district        facility_name          patient_age 
+                 0.0                  0.0                  0.0 
+              gender            diagnosis       treatment_cost 
+                 5.0                  7.8                  5.0 
+medication_available    consultation_type     insurance_status 
+                 0.0                  0.0                  5.0 
+
+--- Doublons ---
+Lignes strictement dupliquees (occurrences en trop) : 232 
+patient_id duplique (occurrences en trop) : 300 
+
+--- Categories : region (avant nettoyage) ---
+# A tibble: 18 × 2
+   region           n
+   <chr>        <int>
+ 1 Adamaoua      1044
+ 2 Extrême-Nord   997
+ 3 Sud            988
+ 4 Est            978
+ 5 Ouest          967
+ 6 Nord-Ouest     966
+ 7 Nord           942
+ 8 Littoral       914
+ 9 Centre         899
+10 Sud-Ouest      856
+11 <NA>           518
+12 LITTORAL        46
+13 SW              40
+14 sud ouest       34
+15 litoral         33
+16 centre          28
+17 CENTER          25
+18 Ctr             25
+
+--- Categories : gender (avant nettoyage) ---
+# A tibble: 9 × 2
+  gender       n
+  <chr>    <int>
+1 Female    4450
+2 Male      4360
+3 <NA>       512
+4 male       174
+5 female     171
+6 M          167
+7 Feminin    165
+8 F          158
+9 Masculin   143
+
+--- Categories : diagnosis (avant nettoyage) ---
+# A tibble: 10 × 2
+   diagnosis                  n
+   <chr>                  <int>
+ 1 Anémie                  1121
+ 2 Malnutrition            1087
+ 3 Infection Respiratoire  1057
+ 4 Paludisme               1053
+ 5 Tuberculose             1049
+ 6 Typhoïde                1048
+ 7 Diarrhée                1042
+ 8 Diabète                 1026
+ 9 Hypertension            1017
+10 <NA>                     800
+
+--- Categories : medication_available ---
+# A tibble: 2 × 2
+  medication_available     n
+  <chr>                <int>
+1 Available             8457
+2 Stockout              1843
+
+--- Categories : consultation_type ---
+# A tibble: 5 × 2
+  consultation_type     n
+  <chr>             <int>
+1 Prenatal           2104
+2 Vaccination        2096
+3 Follow-up          2070
+4 Outpatient         2026
+5 Emergency          2004
+
+--- Categories : insurance_status ---
+# A tibble: 3 × 2
+  insurance_status     n
+  <chr>            <int>
+1 Uninsured         6324
+2 Insured           3456
+3 <NA>               520
+
+--- patient_age : distribution brute ---
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  -5.00   17.00   30.00   30.48   42.00  222.00 
+Ages < 0  : 17 
+Ages > 100: 33 
+
+--- treatment_cost : distribution brute ---
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max.      NAs 
+ -100.00    10.85    16.35   109.10    23.64 50000.00      516 
+Couts negatifs : 16 
+
+--- consultation_date : formats ---
+Exemples : 2025-05-06, 2025-08-05, 2025-11-05, 2025-08-18, 2025-03-21, 2025-07-03, 2025-07-13, 2025-04-09 
+Format AAAA-MM-JJ : 10100  | Format JJ/MM/AAAA : 200  | Autre/non reconnu : 0 
+
+--- district / facility_name : cardinalite ---
+Districts uniques : 30 
+Etablissements uniques : 150 
+
+============================================================
+CONCLUSION EXPLORATION
+============================================================
+Le dataset presente : valeurs manquantes (region, gender, diagnosis,
+treatment_cost, insurance_status), des categories incoherentes
+(casse, abreviations, fautes de frappe sur region/gender), deux
+formats de date melanges, des ages et couts aberrants, et des
+doublons (exacts et par patient_id apres normalisation).
+-> Etape suivante : 03_cleaning.R
